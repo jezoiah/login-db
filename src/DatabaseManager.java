@@ -1,11 +1,11 @@
-package src;
+
 import java.sql.*;
 
 public class DatabaseManager {
 
     private static final String URL = "jdbc:mysql://localhost:8889/javadatabase";
     private static final String USERNAME = "root";
-    private static final String PASSWORD = "";
+    private static final String PASSWORD = "root";
 
     // method to establish a connection to the database
     private Connection getConnection() throws SQLException {

@@ -1,5 +1,3 @@
-package src;
-
 public class Main {
 
     // main method to initialize the DatabaseManager and LoginManager, and start the login process
